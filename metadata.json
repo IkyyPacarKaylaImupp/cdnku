@@ -10070,5 +10070,13 @@
     "size": 13227,
     "uploadedAt": "2026-12-02T05:24:09.634Z",
     "githubPath": "storage/1796189048587_985f2b6cf2b1a7e4.jpg"
+  },
+  "266fcb521c1633e1f6dcc918b2fdbb3c66e134c04b926dc0b343319568a6146159260e82f5f027990c3a22a4b628843074829d0e31689750f6d541652f285f9e": {
+    "filename": "1796191079469_c961e41198ab50dc.jpg",
+    "originalName": "telegram-avatar.jpg",
+    "type": "jpg",
+    "size": 15569,
+    "uploadedAt": "2026-12-02T05:58:00.465Z",
+    "githubPath": "storage/1796191079469_c961e41198ab50dc.jpg"
   }
 }
