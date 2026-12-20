@@ -12654,5 +12654,13 @@
     "size": 491352,
     "uploadedAt": "2026-12-20T22:56:13.785Z",
     "githubPath": "storage/1797807372160_92ea76cbab2a454e.jpg"
+  },
+  "c91fba19c8bd07f6c4decd36de54be2826e9d848fe3be8c3b2e265e2f1eedbe002649c42600f2b2c68e7cd0e558b632ba9a9d678e7ac4eb3ae46ef6d473c754d": {
+    "filename": "1797811157347_3e7d440d45ddfeca.mp4",
+    "originalName": "live.mp4",
+    "type": "mp4",
+    "size": 620216,
+    "uploadedAt": "2026-12-20T23:59:19.008Z",
+    "githubPath": "storage/1797811157347_3e7d440d45ddfeca.mp4"
   }
 }
