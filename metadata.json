@@ -13742,5 +13742,13 @@
     "size": 6216,
     "uploadedAt": "2026-12-26T11:16:14.886Z",
     "githubPath": "storage/1798283773710_3c032ca86f7bd37b.jpg"
+  },
+  "6ead06f43094ba0199494c5590d6d1b245d53a5e5601f471ebadcfa5b060e90d0b33d247903c18f6f77301e28d7c8a4898f351e25f03b05ac059903cbd4f13b4": {
+    "filename": "1798283841789_e6e0b8c0f7a25f2c.jpg",
+    "originalName": "upscaled_1798283840273.jpg",
+    "type": "jpg",
+    "size": 221837,
+    "uploadedAt": "2026-12-26T11:17:23.194Z",
+    "githubPath": "storage/1798283841789_e6e0b8c0f7a25f2c.jpg"
   }
 }
