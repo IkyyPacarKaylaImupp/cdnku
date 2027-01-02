@@ -14630,5 +14630,13 @@
     "size": 491352,
     "uploadedAt": "2027-01-02T13:26:39.823Z",
     "githubPath": "storage/1798896398467_42fd029859342534.jpg"
+  },
+  "c2ae794770b30db77f0488468fd94375a26526e6b60f4ea22a7ab04247d868172d9066931e7c3f60256c8b03b9459356edab96392d418730fa9f6ee96c9b1ea7": {
+    "filename": "1798909001438_9e801bdee0eb4e28.zip",
+    "originalName": "livephoto.zip",
+    "type": "zip",
+    "size": 254458,
+    "uploadedAt": "2027-01-02T16:56:42.983Z",
+    "githubPath": "storage/1798909001438_9e801bdee0eb4e28.zip"
   }
 }
